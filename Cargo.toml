@@ -1,17 +1,18 @@
-[package]
-name = "p2pSFIS"
-version = "0.1.0"
+[workspace]
+resolver = "2"
+members = [
+    "crates/cli",
+    "crates/node-core",
+    "crates/protocol",
+]
+
+[workspace.package]
 edition = "2024"
+version = "0.1.0"
+license = "MIT"
 
-[dependencies]
-    libp2p = { version = "0.57.0", features = [
-        "noise",
-        "ping",
-        "tcp",
-        "tokio",
-        "yamux",
-    ] }
-    tokio = { version = "1", features = ["full"] }
-    futures = "0.3.34"
-    tracing-subscriber = { version = "0.3.23", features = ["env-filter"] }
-
+[workspace.dependencies]
+libp2p = { version = "0.57.0", features = ["macros", "noise", "ping", "tcp", "tokio", "yamux"] }
+tokio = { version = "1", features = ["full"] }
+futures = "0.3.34"
+tracing-subscriber = { version = "0.3.23", features = ["env-filter"] }

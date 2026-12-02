@@ -1,0 +1,11 @@
+[package]
+name = "p2psfis-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+p2psfis-node-core = { path = "../node-core" }
+tokio.workspace = true
+tracing-subscriber.workspace = true
+libp2p.workspace = true

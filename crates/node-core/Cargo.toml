@@ -1,0 +1,9 @@
+[package]
+name = "p2psfis-node-core"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+libp2p.workspace = true
+futures.workspace = true
